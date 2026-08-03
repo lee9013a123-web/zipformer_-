@@ -1,0 +1,3 @@
+# torch, torchaudio and k2 are installed first by scripts/setup.sh or setup.ps1.
+# Their binary versions must match, so they intentionally do not live here.
+-e .
